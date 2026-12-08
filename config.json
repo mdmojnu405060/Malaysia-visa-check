@@ -102,7 +102,7 @@
         },
         {
           "icon": "🎓",
-          "bgImage": "",
+          "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/Student.png",
           "bgOpacity": 1,
           "bn": "স্টুডেন্ট ভিসা চেক",
           "en": "Student Visa Check",
