@@ -123,7 +123,7 @@
     {
       "key": "medical",
       "icon": "🏥",
-      "bgImage": "",
+      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/Fomema.png",
       "bgOpacity": 1,
       "bn": "মেডিকেল চেক",
       "en": "Medical Check",
