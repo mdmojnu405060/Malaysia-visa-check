@@ -147,7 +147,7 @@
     {
       "key": "exchange",
       "icon": "💱",
-      "bgImage": "",
+      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/Takar%20Rate.jpg",
       "bgOpacity": 1,
       "bn": "আজকের টাকার রেট",
       "en": "Exchange Rate",
