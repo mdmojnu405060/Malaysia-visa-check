@@ -3,7 +3,8 @@
     "title": "WELCOME TO MALAYSIA",
     "desc": "আপনার প্রয়োজনীয় সব সার্ভিস এক জায়গায়",
     "image": "",
-    "images": ["https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/file_000000003d788206bf5e716d05783145.png"
+    "images": [
+      "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/file_000000003d788206bf5e716d05783145.png"
     ],
     "slideInterval": 3500,
     "link": ""
@@ -16,14 +17,36 @@
   "showReminderCard": true,
   "services": [
     {
-      "key": "visa",
+      "key": "visa_group",
       "icon": "🛂",
       "bn": "ভিসা চেক",
       "en": "Visa Check",
-      "sub": "Malaysia Visa Status",
-      "url": "https://imigresen-online.imi.gov.my/eservices/checkEpassValid?hl=en-GB",
+      "sub": "Worker / Student / Tourist",
       "gold": false,
-      "active": true
+      "active": true,
+      "options": [
+        {
+          "icon": "👷",
+          "bn": "ওয়ার্ক পারমিট / ওয়ার্কার ভিসা চেক",
+          "en": "Worker Visa / Work Permit Check",
+          "sub": "Malaysia ePASS / Immigration Check",
+          "url": "https://imigresen-online.imi.gov.my/eservices/checkEpassValid?hl=en-GB"
+        },
+        {
+          "icon": "🎓",
+          "bn": "স্টুডেন্ট ভিসা চেক",
+          "en": "Student Visa Check",
+          "sub": "EMGS Application Status",
+          "url": "https://visa.educationmalaysia.gov.my/emgs/application/searchForm/"
+        },
+        {
+          "icon": "🧳",
+          "bn": "টুরিস্ট ভিসা চেক",
+          "en": "Tourist Visa Check",
+          "sub": "Malaysia eVisa Status Check",
+          "url": "https://malaysiavisa.imi.gov.my/evisa/check-evisa"
+        }
+      ]
     },
     {
       "key": "medical",
@@ -76,24 +99,39 @@
       "active": true
     },
     {
-      "key": "permit",
-      "icon": "📄",
-      "bn": "ওয়ার্ক পারমিট",
-      "en": "Work Permit",
-      "sub": "Work Permit Services",
-      "url": "https://imigresen-online.imi.gov.my/eservices/myPra",
+      "key": "eskl_appointment",
+      "icon": "📅",
+      "bn": "ESKL অ্যাপয়েন্টমেন্ট",
+      "en": "ESKL Appointment",
+      "sub": "Book Appointment Slot",
+      "url": "https://www.expatservicesmy.com/ESKLPublicportal/Appointment/BookAppointment",
       "gold": false,
       "active": true
     },
     {
-      "key": "flight",
+      "key": "flight_group",
       "icon": "✈️",
-      "bn": "প্লেনের টিকিট",
+      "bn": "বিমানের টিকিট",
       "en": "Flight Ticket",
-      "sub": "Air Ticket Booking",
-      "url": "https://www.skyscanner.com.my/",
+      "sub": "AirAsia / Biman Bangladesh",
       "gold": false,
-      "active": false
+      "active": true,
+      "options": [
+        {
+          "icon": "🛫",
+          "bn": "এয়ার এশিয়া (AirAsia)",
+          "en": "AirAsia Flight Booking",
+          "sub": "airasia.com",
+          "url": "https://www.airasia.com/en/gb/"
+        },
+        {
+          "icon": "🇧🇩",
+          "bn": "বিমান বাংলাদেশ এয়ারলাইন্স",
+          "en": "Biman Bangladesh Airlines",
+          "sub": "biman-airlines.com",
+          "url": "https://www.biman-airlines.com/#gsc.tab=0"
+        }
+      ]
     }
   ]
 }
