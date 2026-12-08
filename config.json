@@ -3,6 +3,8 @@
     "title": "WELCOME TO MALAYSIA",
     "desc": "আপনার প্রয়োজনীয় সব সার্ভিস এক জায়গায়",
     "image": "",
+    "images": [],
+    "slideInterval": 3500,
     "link": ""
   },
   "youtube": {
