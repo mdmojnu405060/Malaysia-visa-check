@@ -20,13 +20,14 @@
   "contact": {
     "whatsapp": "+60176067689",
     "facebook": "https://www.facebook.com/share/19dgVNf7Mr/",
-    "supportEmail": "support@malaysiavisacheck.app"
+    "supportEmail": "support@malaysiavisacheck.app",
+    "privacyPolicyUrl": "https://mdmojnu405060.github.io/Malaysia-visa-check/privacy-policy-malaysia-visa-services.html"
   },
   "ads": {
     "enabled": true,
     "provider": "admob_bridge_and_custom",
     "folderOpenAd": {
-      "enabled": true,
+      "enabled": false,
       "adUnitId": "ca-app-pub-3940256099942544/1033173712",
       "durationSeconds": 4,
       "sponsorLabel": "Folder Ad • বিজ্ঞাপন",
@@ -37,6 +38,9 @@
       "enabled": true,
       "adUnitId": "ca-app-pub-3940256099942544/1033173712",
       "durationSeconds": 5,
+      "everyNthOpen": 3,
+      "minGapSeconds": 60,
+      "customNotice": false,
       "sponsorLabel": "Website Ad • বিজ্ঞাপন",
       "sponsorTitle": "ওয়েবসাইটে যাওয়ার আগে বিজ্ঞাপন",
       "sponsorDesc": "বিজ্ঞাপন শেষ হওয়ার সাথে সাথে আপনি সরাসরি ওয়েবসাইটে প্রবেশ করবেন।"
@@ -47,13 +51,13 @@
       "rotateIntervalMs": 6000,
       "slides": [
         {
-          "tag": "BANNER AD • SPONSORED",
+          "tag": "SUPPORT • সাপোর্ট",
           "title": "মালয়েশিয়া ভিসা, মেডিকেল ও রেট চেক এক অ্যাপে",
           "sub": "অফিসিয়াল পোর্টাল ডিরেক্টরি • WhatsApp: +60176067689",
           "url": "https://www.facebook.com/share/19dgVNf7Mr/"
         },
         {
-          "tag": "BANNER AD • SUPPORT",
+          "tag": "UPDATE • আপডেট",
           "title": "বিমানের টিকিট ও ESKL অ্যাপয়েন্টমেন্ট আপডেট",
           "sub": "AirAsia • Biman Bangladesh • দ্রুত লিংক অ্যাক্সেস",
           "url": "https://wa.me/60176067689"
@@ -79,9 +83,8 @@
     {
       "key": "visa_group",
       "icon": "🛂",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/1796721846997.png",
-
-      "bgOpacity": 0.85,
+      "bgImage": "",
+      "bgOpacity": 1,
       "bn": "ভিসা চেক",
       "en": "Visa Check",
       "sub": "Worker / Student / Tourist",
@@ -91,7 +94,7 @@
         {
           "icon": "👷",
           "bgImage": "",
-          "bgOpacity": 0.35,
+          "bgOpacity": 1,
           "bn": "ওয়ার্ক পারমিট / ওয়ার্কার ভিসা চেক",
           "en": "Worker Visa / Work Permit Check",
           "sub": "Malaysia ePASS / Immigration Check",
@@ -100,7 +103,7 @@
         {
           "icon": "🎓",
           "bgImage": "",
-          "bgOpacity": 0.35,
+          "bgOpacity": 1,
           "bn": "স্টুডেন্ট ভিসা চেক",
           "en": "Student Visa Check",
           "sub": "EMGS Application Status",
@@ -109,7 +112,7 @@
         {
           "icon": "🧳",
           "bgImage": "",
-          "bgOpacity": 0.35,
+          "bgOpacity": 1,
           "bn": "টুরিস্ট ভিসা চেক",
           "en": "Tourist Visa Check",
           "sub": "Malaysia eVisa Status Check",
@@ -121,7 +124,7 @@
       "key": "medical",
       "icon": "🏥",
       "bgImage": "",
-      "bgOpacity": 0.35,
+      "bgOpacity": 1,
       "bn": "মেডিকেল চেক",
       "en": "Medical Check",
       "sub": "FOMEMA Status",
@@ -133,7 +136,7 @@
       "key": "cidb",
       "icon": "👷",
       "bgImage": "",
-      "bgOpacity": 0.35,
+      "bgOpacity": 1,
       "bn": "CIDB চেক",
       "en": "CIDB Check",
       "sub": "Worker Registration",
@@ -145,7 +148,7 @@
       "key": "exchange",
       "icon": "💱",
       "bgImage": "",
-      "bgOpacity": 0.35,
+      "bgOpacity": 1,
       "bn": "আজকের টাকার রেট",
       "en": "Exchange Rate",
       "sub": "MYR → BDT / NPR / IDR",
@@ -157,7 +160,7 @@
       "key": "gold",
       "icon": "🪙",
       "bgImage": "",
-      "bgOpacity": 0.35,
+      "bgOpacity": 1,
       "bn": "স্বর্ণের আজকের রেট",
       "en": "Today's Gold Rate",
       "sub": "916 • 999 Gold",
@@ -169,7 +172,7 @@
       "key": "passport",
       "icon": "📘",
       "bgImage": "",
-      "bgOpacity": 0.35,
+      "bgOpacity": 1,
       "bn": "পাসপোর্ট চেক",
       "en": "Passport Check",
       "sub": "Passport Services",
@@ -181,7 +184,7 @@
       "key": "eskl_appointment",
       "icon": "📅",
       "bgImage": "",
-      "bgOpacity": 0.35,
+      "bgOpacity": 1,
       "bn": "ESKL অ্যাপয়েন্টমেন্ট",
       "en": "ESKL Appointment",
       "sub": "Book Appointment Slot",
@@ -193,7 +196,7 @@
       "key": "flight_group",
       "icon": "✈️",
       "bgImage": "",
-      "bgOpacity": 0.35,
+      "bgOpacity": 1,
       "bn": "বিমানের টিকিট",
       "en": "Flight Ticket",
       "sub": "AirAsia / Biman Bangladesh",
@@ -203,7 +206,7 @@
         {
           "icon": "🛫",
           "bgImage": "",
-          "bgOpacity": 0.35,
+          "bgOpacity": 1,
           "bn": "এয়ার এশিয়া (AirAsia)",
           "en": "AirAsia Flight Booking",
           "sub": "airasia.com",
@@ -212,7 +215,7 @@
         {
           "icon": "🇧🇩",
           "bgImage": "",
-          "bgOpacity": 0.35,
+          "bgOpacity": 1,
           "bn": "বিমান বাংলাদেশ এয়ারলাইন্স",
           "en": "Biman Bangladesh Airlines",
           "sub": "biman-airlines.com",
