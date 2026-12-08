@@ -1,0 +1,96 @@
+{
+  "banner": {
+    "title": "WELCOME TO MALAYSIA",
+    "desc": "আপনার প্রয়োজনীয় সব সার্ভিস এক জায়গায়",
+    "image": "",
+    "link": ""
+  },
+  "youtube": {
+    "title": "MOJNU THE GAMER",
+    "desc": "আমাদের YouTube Channel",
+    "url": "https://youtube.com/@mojnuthegamer245?si=Wn-43GgwpkUK1JMq"
+  },
+  "showReminderCard": true,
+  "services": [
+    {
+      "key": "visa",
+      "icon": "🛂",
+      "bn": "ভিসা চেক",
+      "en": "Visa Check",
+      "sub": "Malaysia Visa Status",
+      "url": "https://imigresen-online.imi.gov.my/eservices/checkEpassValid?hl=en-GB",
+      "gold": false,
+      "active": true
+    },
+    {
+      "key": "medical",
+      "icon": "🏥",
+      "bn": "মেডিকেল চেক",
+      "en": "Medical Check",
+      "sub": "FOMEMA Status",
+      "url": "https://eservices.imi.gov.my/myimms/FomemaStatus?lang=en&module=fomema",
+      "gold": false,
+      "active": true
+    },
+    {
+      "key": "cidb",
+      "icon": "👷",
+      "bn": "CIDB চেক",
+      "en": "CIDB Check",
+      "sub": "Worker Registration",
+      "url": "https://cims.cidb.gov.my/PBSearchv3/finder?lang=ms",
+      "gold": false,
+      "active": true
+    },
+    {
+      "key": "exchange",
+      "icon": "💱",
+      "bn": "আজকের টাকার রেট",
+      "en": "Exchange Rate",
+      "sub": "MYR → BDT / NPR / IDR",
+      "url": "https://mta.eremit.com.my/exchange",
+      "gold": false,
+      "active": true
+    },
+    {
+      "key": "gold",
+      "icon": "🪙",
+      "bn": "স্বর্ণের আজকের রেট",
+      "en": "Today's Gold Rate",
+      "sub": "916 • 999 Gold",
+      "url": "https://www.hargaemas.my/",
+      "gold": true,
+      "active": true
+    },
+    {
+      "key": "passport",
+      "icon": "📘",
+      "bn": "পাসপোর্ট চেক",
+      "en": "Passport Check",
+      "sub": "Passport Services",
+      "url": "https://imigresen-online.imi.gov.my/eservices/main",
+      "gold": false,
+      "active": true
+    },
+    {
+      "key": "permit",
+      "icon": "📄",
+      "bn": "ওয়ার্ক পারমিট",
+      "en": "Work Permit",
+      "sub": "Work Permit Services",
+      "url": "https://imigresen-online.imi.gov.my/eservices/myPra",
+      "gold": false,
+      "active": true
+    },
+    {
+      "key": "flight",
+      "icon": "✈️",
+      "bn": "প্লেনের টিকিট",
+      "en": "Flight Ticket",
+      "sub": "Air Ticket Booking",
+      "url": "https://www.skyscanner.com.my/",
+      "gold": false,
+      "active": false
+    }
+  ]
+}
