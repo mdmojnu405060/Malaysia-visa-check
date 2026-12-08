@@ -83,7 +83,7 @@
     {
       "key": "visa_group",
       "icon": "🛂",
-      "bgImage": "",
+      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/ea9e45e3b5840cdd3d5b08214765466a8f35a1d1/1796721846997.png",
       "bgOpacity": 1,
       "bn": "ভিসা চেক",
       "en": "Visa Check",
