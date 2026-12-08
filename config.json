@@ -195,7 +195,7 @@
     {
       "key": "flight_group",
       "icon": "✈️",
-      "bgImage": "",
+      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/visa.png",
       "bgOpacity": 1,
       "bn": "বিমানের টিকিট",
       "en": "Flight Ticket",
