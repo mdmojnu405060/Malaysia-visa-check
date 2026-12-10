@@ -20,34 +20,21 @@
   "contact": {
     "whatsapp": "+60176067689",
     "facebook": "https://www.facebook.com/share/19dgVNf7Mr/",
-    "supportEmail": "support@malaysiavisacheck.app",
+    "supportEmail": "mojnu405060@gmail.com",
     "privacyPolicyUrl": "https://mdmojnu405060.github.io/Malaysia-visa-check/privacy-policy-malaysia-visa-services.html"
   },
   "ads": {
-    "enabled": true,
-    "provider": "admob_bridge_and_custom",
-    "folderOpenAd": {
-      "enabled": false,
-      "adUnitId": "ca-app-pub-3940256099942544/1033173712",
-      "durationSeconds": 4,
-      "sponsorLabel": "Folder Ad • বিজ্ঞাপন",
-      "sponsorTitle": "অপশন তালিকা খুলছে...",
-      "sponsorDesc": "বিজ্ঞাপন শেষ হওয়ার সাথে সাথে ভেতরের বাটন/অপশনগুলো খুলে যাবে।"
-    },
+    "enabled": false,
+    "provider": "admob_native_bridge",
     "websiteOpenAd": {
-      "enabled": true,
-      "adUnitId": "ca-app-pub-3940256099942544/1033173712",
-      "durationSeconds": 5,
-      "everyNthOpen": 3,
-      "minGapSeconds": 60,
-      "customNotice": false,
-      "sponsorLabel": "Website Ad • বিজ্ঞাপন",
-      "sponsorTitle": "ওয়েবসাইটে যাওয়ার আগে বিজ্ঞাপন",
-      "sponsorDesc": "বিজ্ঞাপন শেষ হওয়ার সাথে সাথে আপনি সরাসরি ওয়েবসাইটে প্রবেশ করবেন।"
+      "enabled": false,
+      "adUnitId": "",
+      "everyNthOpen": 1,
+      "minGapSeconds": 5
     },
     "bottomBanner": {
-      "enabled": true,
-      "adUnitId": "ca-app-pub-3940256099942544/6300978111",
+      "enabled": false,
+      "adUnitId": "",
       "rotateIntervalMs": 6000,
       "slides": [
         {
@@ -71,10 +58,10 @@
     "url": "https://youtube.com/@mojnuthegamer245?si=Wn-43GgwpkUK1JMq"
   },
   "appInfo": {
-    "appName": "Malaysia Visa & Services",
-    "version": "1.7.0",
+    "appName": "MOJNU MALAYSIA VISA CHECK",
+    "version": "1.9.1",
     "developer": "MOJNU THE GAMER",
-    "supportEmail": "support@malaysiavisacheck.app",
+    "supportEmail": "mojnu405060@gmail.com",
     "whatsapp": "+60176067689",
     "facebook": "https://www.facebook.com/share/19dgVNf7Mr/",
     "lastUpdated": "December 2026"
@@ -82,8 +69,8 @@
   "services": [
     {
       "key": "visa_group",
-      "icon": "👷",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/ea9e45e3b5840cdd3d5b08214765466a8f35a1d1/1796721846997.png",
+      "icon": "🛂",
+      "bgImage": "",
       "bgOpacity": 1,
       "bn": "ভিসা চেক",
       "en": "Visa Check",
@@ -102,7 +89,7 @@
         },
         {
           "icon": "🎓",
-          "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/Student.png",
+          "bgImage": "",
           "bgOpacity": 1,
           "bn": "স্টুডেন্ট ভিসা চেক",
           "en": "Student Visa Check",
@@ -123,7 +110,7 @@
     {
       "key": "medical",
       "icon": "🏥",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/Fomema.png",
+      "bgImage": "",
       "bgOpacity": 1,
       "bn": "মেডিকেল চেক",
       "en": "Medical Check",
@@ -135,7 +122,7 @@
     {
       "key": "cidb",
       "icon": "👷",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/1796722062829.png",
+      "bgImage": "",
       "bgOpacity": 1,
       "bn": "CIDB চেক",
       "en": "CIDB Check",
@@ -147,24 +134,24 @@
     {
       "key": "exchange",
       "icon": "💱",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/Takar%20Rate.jpg",
+      "bgImage": "",
       "bgOpacity": 1,
       "bn": "আজকের টাকার রেট",
       "en": "Exchange Rate",
       "sub": "MYR → BDT / NPR / IDR",
-      "url": "https://mta.eremit.com.my/exchange",
+      "url": "https://democorp.digitalmta.com/exchange",
       "gold": false,
       "active": true
     },
     {
       "key": "gold",
       "icon": "🪙",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/gold-icon_edit_23262136718832.png",
+      "bgImage": "",
       "bgOpacity": 1,
       "bn": "স্বর্ণের আজকের রেট",
       "en": "Today's Gold Rate",
       "sub": "916 • 999 Gold",
-      "url": "https://www.hargaemas.my/",
+      "url": "https://chiangheng.com/",
       "gold": true,
       "active": true
     },
@@ -182,7 +169,8 @@
     },
     {
       "key": "eskl_appointment",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/Screenshot_20261209_001120_com_android_chrome_ChromeTabbedActivity_edit_23474393232293.jpg",
+      "icon": "📅",
+      "bgImage": "",
       "bgOpacity": 1,
       "bn": "ESKL অ্যাপয়েন্টমেন্ট",
       "en": "ESKL Appointment",
@@ -194,7 +182,7 @@
     {
       "key": "flight_group",
       "icon": "✈️",
-      "bgImage": "https://raw.githubusercontent.com/mdmojnu405060/Malaysia-visa-check/refs/heads/main/visa.png",
+      "bgImage": "",
       "bgOpacity": 1,
       "bn": "বিমানের টিকিট",
       "en": "Flight Ticket",
@@ -222,5 +210,13 @@
         }
       ]
     }
-  ]
+  ],
+  "imageCache": {
+    "enabled": true,
+    "maxEntries": 40,
+    "maxTotalMB": 20,
+    "maxImageMB": 4,
+    "maxAgeDays": 7,
+    "fetchTimeoutMs": 25000
+  }
 }
