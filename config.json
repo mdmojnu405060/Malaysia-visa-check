@@ -1,7 +1,7 @@
 {
   "banner": {
     "title": "WELCOME TO MALAYSIA",
-    "desc": "আপনার প্রয়োজনীয় সব সার্ভিস এক জায়গায়",
+    "desc": "আপনার প্রয়োজনীয় সব সার্ভিস এক জায়গায়",
     "slideInterval": 3500,
     "slides": [
       {
@@ -24,9 +24,9 @@
   "ticker": {
     "enabled": true,
     "badge": "জরুরি খবর",
-    "text": "গুরুত্বপূর্ণ ঘোষণা: এটি কোনো সরকারি অ্যাপ নয়; সরকারি পোর্টালের তথ্য অফিসিয়াল সাইটে যাচাই করুন। যেকোনো সহায়তায় WhatsApp (+60176067689) বা Facebook পেজে যোগাযোগ করুন।",
+    "text": "Not a government app. এটি কোনো সরকারি অ্যাপ নয়; তথ্য মূল ওয়েবসাইটে যাচাই করুন। যেকোনো সহায়তায় WhatsApp (+60176067689) বা Facebook পেজে যোগাযোগ করুন।",
     "fullTitle": "জরুরি খবর ও গুরুত্বপূর্ণ ঘোষণা",
-    "fullDetails": "এটি কোনো সরকারি অ্যাপ নয়। ব্যবহারকারীদের সুবিধার্থে মালয়েশিয়ার অফিসিয়াল সরকারি ও পাবলিক ওয়েবসাইটের লিংক একসাথে দেওয়া হয়েছে। ভিসা, মেডিকেল বা রেট সংক্রান্ত তথ্য মূল ওয়েবসাইটে যাচাই করে নেবেন।\n\nযোগাযোগ ও সাপোর্ট:\n• WhatsApp: +60176067689\n• Facebook: https://www.facebook.com/share/19dgVNf7Mr/",
+    "fullDetails": "এটি কোনো সরকারি অ্যাপ নয়। ব্যবহারকারীদের সুবিধার্থে মালয়েশিয়ার সরকারি ও অন্যান্য পাবলিক ওয়েবসাইটের লিংক একসাথে দেওয়া হয়েছে। This app is not affiliated with, endorsed by, or representing any government agency. ভিসা, মেডিকেল বা রেট সংক্রান্ত তথ্য মূল ওয়েবসাইটে যাচাই করে নেবেন।\n\nযোগাযোগ ও সাপোর্ট:\n• WhatsApp: +60176067689\n• Facebook: https://www.facebook.com/share/19dgVNf7Mr/",
     "speedSeconds": 18
   },
   "contact": {
@@ -51,13 +51,13 @@
       "slides": [
         {
           "tag": "SUPPORT • সাপোর্ট",
-          "title": "মালয়েশিয়া ভিসা, মেডিকেল ও রেট চেক এক অ্যাপে",
-          "sub": "অফিসিয়াল পোর্টাল ডিরেক্টরি • WhatsApp: +60176067689",
+          "title": "মালয়েশিয়া ভিসা, মেডিকেল ও রেট চেক এক অ্যাপে",
+          "sub": "পাবলিক ওয়েবসাইটের লিংক • WhatsApp: +60176067689",
           "url": "https://www.facebook.com/share/19dgVNf7Mr/"
         },
         {
           "tag": "UPDATE • আপডেট",
-          "title": "বিমানের টিকিট ও ESKL অ্যাপয়েন্টমেন্ট আপডেট",
+          "title": "বিমানের টিকিট ও ESKL অ্যাপয়েন্টমেন্ট আপডেট",
           "sub": "AirAsia • Biman Bangladesh • দ্রুত লিংক অ্যাক্সেস",
           "url": "https://wa.me/60176067689"
         }
@@ -76,7 +76,7 @@
   },
   "appInfo": {
     "appName": "MOJNU MALAYSIA VISA CHECK",
-    "version": "1.9.1",
+    "version": "1.9.2",
     "developer": "MOJNU THE GAMER",
     "supportEmail": "mojnu405060@gmail.com",
     "whatsapp": "+60176067689",
@@ -99,7 +99,7 @@
           "icon": "👷",
           "bgImage": "",
           "bgOpacity": 1,
-          "bn": "ওয়ার্ক পারমিট / ওয়ার্কার ভিসা চেক",
+          "bn": "ওয়ার্ক পারমিট / ওয়ার্কার ভিসা চেক",
           "en": "Worker Visa / Work Permit Check",
           "sub": "Malaysia ePASS / Immigration Check",
           "url": "https://imigresen-online.imi.gov.my/eservices/checkEpassValid?hl=en-GB"
@@ -189,7 +189,7 @@
       "icon": "📅",
       "bgImage": "",
       "bgOpacity": 1,
-      "bn": "ESKL অ্যাপয়েন্টমেন্ট",
+      "bn": "ESKL অ্যাপয়েন্টমেন্ট",
       "en": "ESKL Appointment",
       "sub": "Book Appointment Slot",
       "url": "https://www.expatservicesmy.com/ESKLPublicportal/Appointment/BookAppointment",
@@ -211,7 +211,7 @@
           "icon": "🛫",
           "bgImage": "",
           "bgOpacity": 1,
-          "bn": "এয়ার এশিয়া (AirAsia)",
+          "bn": "এয়ার এশিয়া (AirAsia)",
           "en": "AirAsia Flight Booking",
           "sub": "airasia.com",
           "url": "https://www.airasia.com/en/gb/"
@@ -220,7 +220,7 @@
           "icon": "🇧🇩",
           "bgImage": "",
           "bgOpacity": 1,
-          "bn": "বিমান বাংলাদেশ এয়ারলাইন্স",
+          "bn": "বিমান বাংলাদেশ এয়ারলাইন্স",
           "en": "Biman Bangladesh Airlines",
           "sub": "biman-airlines.com",
           "url": "https://www.biman-airlines.com/#gsc.tab=0"
